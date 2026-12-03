@@ -1,0 +1,52 @@
+---
+title: "Mixed Rice with Chicken Thighs"
+description: "Seared bone-in chicken thighs cooked on top of seasoned rice and vegetables in a Vermicular Musui-Kamado on the rice setting."
+date: 2026-12-03
+categories: [dinner]
+servings: "3"
+active-time: "20 min"
+total-time: "1 hr 15 min"
+---
+
+**Serves** {{< meta servings >}} · **Active** {{< meta active-time >}} · **Total** {{< meta total-time >}}
+
+Written for a Vermicular Musui-Kamado. The thighs are seared skin-side down,
+then set skin-up on the rice so the skin stays out of the liquid. The rice
+setting is raised from 2 to 4 cups to account for the chicken and vegetables.
+
+## Ingredients
+
+- 450 g (1 lb) bone-in, skin-on chicken thighs
+- Kosher salt
+- 14 g (1 tbsp) neutral oil
+- 15 g (1½ tbsp) grated ginger
+- 1 bunch scallions, white parts chopped
+- 30 g (2 tbsp) sake
+- 1 tsp mirin
+- 36 g (2 tbsp) soy sauce
+- 200 g daikon or cabbage, chopped
+- 2 Vermicular rice cups (360 ml, about 300 g) short-grain rice
+
+## Method
+
+1. Salt the chicken on both sides.
+2. Heat the Musui on Medium until it shows Grill OK. Add the oil.
+3. Lay the thighs skin-side down. Cook without moving them until the skin is
+   crisp and the thighs release from the pot. Set aside and turn the heat off.
+4. In a bowl, mix the ginger, scallion whites, sake, mirin, and soy sauce.
+5. Rinse the rice until the water runs mostly clear. Drain.
+6. Put the rice in the Musui and add water for 2 cups of rice according to the
+   Musui instructions.
+7. Add the vegetables and the soy sauce mixture over the rice. Don't stir.
+8. Set the thighs skin-up on top.
+9. Cook on the rice setting for 4 cups.
+10. Check the thigh next to the bone reads at least 175 °F. Fold everything
+    together before serving.
+
+## Notes
+
+- If you have time, dry brine the thighs: salt them and refrigerate uncovered
+  overnight.
+- Most vegetables that hold up to steaming work in place of daikon or cabbage.
+- The rice setting goes up by about 1 cup for every 330 g of extra ingredients.
+  Adjust it if you change the amount of chicken or vegetables.
